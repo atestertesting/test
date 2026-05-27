@@ -14,7 +14,7 @@ export default function Contact() {
           <div>
             <p className="text-sm text-gray-400 mb-1">Email</p>
             <a href="mailto:itemos.aqp2@gmail.com" className="text-white hover:text-purple-400 transition">
-              itemos.aqp2@gmail.com
+              robertito_tu_terror@gmail.com
             </a>
           </div>
         </div>
